@@ -1,0 +1,18 @@
+{
+  "simplernn": {
+    "test_loss": 1.583223819732666,
+    "test_accuracy": 0.34333333373069763
+  },
+  "lstm": {
+    "test_loss": 1.3272913694381714,
+    "test_accuracy": 0.3908333480358124
+  },
+  "gru": {
+    "test_loss": 1.5924110412597656,
+    "test_accuracy": 0.21916666626930237
+  },
+  "transformer": {
+    "test_loss": 0.5998077309131622,
+    "test_accuracy": 0.7916666666666666
+  }
+}
